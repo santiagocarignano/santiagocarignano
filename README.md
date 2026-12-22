@@ -1,17 +1,29 @@
-# Hey there! 👋
+# Hey, I'm Santiago <img src="https://santiagocarignano.com/marca/icono.svg" width="22">
 
-I'm **Santiago Carignano**, a Software Engineer from Argentina 🇦🇷 currently serving as **CTO at AyronOne**.
+**Everything is data.** Notes from an engineer who moved into business.
 
-I hold a **Bachelor's Degree in Telecommunications Engineering** and I'm currently pursuing a **Master of Business & Technology** — bridging the gap between tech and strategy.
+Telecommunications engineer from Argentina 🇦🇷. For the last 6 years I've been building data and AI systems: from the ground segment of a satellite to grain plants, farms and factories. Today I'm also on the business side, co-founding a data & AI company for energy, agro and manufacturing.
 
-## What I work with 🛠️
+I write about what I build and what I research at **[santiagocarignano.com](https://santiagocarignano.com)**.
 
-**Infrastructure & Cloud:** Kubernetes, Docker, Terraform, AWS, GCP — building and orchestrating cloud environments since 2020.
+### Where I've been 🛰️
+- **Co-founder** · data & AI platforms for energy, biogas, oil, agro and manufacturing
+- **DataArt · LATAM Airlines** · Staff Lead, Operations: a team of 30 engineers running cloud infrastructure
+- **Mavin** · Head of AI & Data Platforms
+- **Telecom Argentina** · Data Engineer, pipelines on Google Cloud
+- **Ascentio** · Systems Engineer, ground segment of the SABIA-Mar satellite
 
-**Backend Development:** Python, FastAPI, Django — designing scalable APIs and services.
+### What I work with 🛠️
+- **Data & AI:** pipelines, ingestion, data platforms, machine learning in production
+- **Cloud & infra:** GCP, AWS, Kubernetes, Docker, Terraform
+- **Backend:** Python, FastAPI, Django
 
-**Leadership:** Strategic planning, analytical thinking, and conflict resolution applied to engineering teams and product decisions.
+### Education 🎓
+- Telecommunications Engineering · UNRC
+- Master in Business & Technology · Universidad de San Andrés (in progress)
+- Google Cloud Professional Cloud Architect
 
-## Let's connect 📬
-
-[![Email](https://img.shields.io/badge/Email-carignanosanti@gmail.com-red?style=flat&logo=gmail)](mailto:carignanosanti@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Santiago%20Carignano-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/santiagocarignano/)
+### Let's connect 📬
+[![Web](https://img.shields.io/badge/Web-santiagocarignano.com-34d399?style=flat-square)](https://santiagocarignano.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Santiago%20Carignano-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/santiagocarignano)
+[![YouTube](https://img.shields.io/badge/YouTube-@s.carignano-FF0000?style=flat-square&logo=youtube)](https://www.youtube.com/@s.carignano)
