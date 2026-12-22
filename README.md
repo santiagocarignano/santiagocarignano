@@ -1,4 +1,4 @@
-# Hey, I'm Santiago <img src="https://santiagocarignano.com/marca/icono.svg" width="22">
+# Hey, I'm Santiago <img src="icono.png" width="28" align="absmiddle">
 
 **Everything is data.** Notes from an engineer who moved into business.
 
